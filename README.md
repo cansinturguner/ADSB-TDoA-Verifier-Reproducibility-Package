@@ -104,7 +104,7 @@ protocol before the test are listed with their reasons in
 ## Citation
 
 Archived on Zenodo: https://doi.org/10.5281/zenodo.24710927 (version 1.0.0).
-Source repository: https://github.com/cansinturguner/ADSB-TDoA-Verifier
+Source repository: https://github.com/cansinturguner/ADSB-TDoA-Verifier-Reproducibility-Package
 Citation metadata are in `CITATION.cff`.
 
 ## License

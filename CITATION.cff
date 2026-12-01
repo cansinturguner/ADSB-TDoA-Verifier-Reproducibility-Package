@@ -5,7 +5,7 @@ type: software
 version: 1.0.0
 date-released: 2026-12-01
 doi: 10.5281/zenodo.24710927
-repository-code: "https://github.com/cansinturguner/ADSB-TDoA-Verifier"
+repository-code: "https://github.com/cansinturguner/ADSB-TDoA-Verifier-Reproducibility-Package"
 authors:
   - family-names: Turguner
     given-names: Cansin
