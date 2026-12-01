@@ -1,0 +1,19 @@
+{
+  "partitions": [
+    {
+      "name": "train_3_4_5",
+      "reports": 1151528,
+      "row_id_sha256": "7436008652cbbdc9d31669eb7540be1e0fcc956b8c89d59a58dd667ab4b1e227"
+    },
+    {
+      "name": "subset6A_clock_earlystop",
+      "reports": 60997,
+      "row_id_sha256": "e9ac26815fce415dcb499a647f3e82493f4b8f935483dc7799b2678a69ac6040"
+    },
+    {
+      "name": "subset6B_conformal",
+      "reports": 59478,
+      "row_id_sha256": "d59d29a614ab6c14b2a4e5ca488addd7a4ed9282eb936364b93a4f81f818e5b7"
+    }
+  ]
+}

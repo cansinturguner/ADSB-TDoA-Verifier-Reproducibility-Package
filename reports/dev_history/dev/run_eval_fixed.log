@@ -1,0 +1,6 @@
+21:17:55 train 1151528 subset6A 60997 subset6B 59478
+21:17:55 loaded set_transformer seed 0
+21:17:55 loaded deepsets seed 0
+21:18:13 B6 trained
+21:18:44 G1 set_transformer_seed0 passing cells (3-6 rx, <=1 km): 2 of 9
+21:18:44 G1 deepsets_seed0 passing cells (3-6 rx, <=1 km): 6 of 9

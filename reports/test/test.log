@@ -1,0 +1,35 @@
+23:24:29 all 30 frozen hashes match
+23:27:46 FAR done
+23:30:37 A0 100 done
+23:33:27 A0 300 done
+23:36:16 A0 1000 done
+23:39:05 A0 3000 done
+23:57:57 A0 10000 done
+23:59:29 spoofers done
+00:07:29 stress done
+  out[f"{nm}_mean"] = np.nanmean([out[f"{nm}_seed{s}"] for s in SEEDS], axis=0)
+  return np.nanmedian(y, axis=1)
+  T = (w * b.tau).sum(1) / w.sum(1)
+  med = np.nanmedian(np.where(b.mask, b.tau, np.nan), axis=1)
+  T = (w * b.tau).sum(1) / w.sum(1)
+  return np.nanmedian(y, axis=1)
+  out[f"{nm}_mean"] = np.nanmean([out[f"{nm}_seed{s}"] for s in SEEDS], axis=0)
+  out[f"{nm}_mean"] = np.nanmean([out[f"{nm}_seed{s}"] for s in SEEDS], axis=0)
+  out[f"{nm}_mean"] = np.nanmean([out[f"{nm}_seed{s}"] for s in SEEDS], axis=0)
+  out[f"{nm}_mean"] = np.nanmean([out[f"{nm}_seed{s}"] for s in SEEDS], axis=0)
+  out[f"{nm}_mean"] = np.nanmean([out[f"{nm}_seed{s}"] for s in SEEDS], axis=0)
+00:23:08 track done
+00:32:42 untrusted done
+00:34:08 A3 B_RF_mad 1000.0
+00:35:33 A3 B2b_pos_glrt 1000.0
+00:44:03 A3 B4_huber 1000.0
+00:51:29 A3 B6_gbt 1000.0
+00:53:26 A3 deepsets_seed0 1000.0
+00:55:33 A3 set_transformer_seed0 1000.0
+00:56:56 A3 B_RF_mad 3000.0
+00:58:19 A3 B2b_pos_glrt 3000.0
+00:59:42 A3 B4_huber 3000.0
+01:01:07 A3 B6_gbt 3000.0
+01:03:02 A3 deepsets_seed0 3000.0
+01:05:08 A3 set_transformer_seed0 3000.0
+01:05:10 TEST FINISHED

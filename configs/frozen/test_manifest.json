@@ -1,0 +1,12 @@
+{
+  "7": {
+    "row_id_sha256": "0730ad76cc1264712349288a66e09ee75c0e241ce3a3b200a68bf6aff7c7516a",
+    "sets_file_sha256": "dd54d0fef35fd003154fb37c3c637c2de6faefa63b1639cf46e8afe513110e7b",
+    "trusted_reports_after_burn_in": 173197
+  },
+  "8": {
+    "row_id_sha256": "f59d51c0a3272f2fe5e7990411fdcd50dbcc451e2dbee4315b7b1e441d2659a5",
+    "sets_file_sha256": "1ff51f6ddbfabd0710caed3a14f1e4d4226aaadcc81683cb897fbea8d953e45d",
+    "trusted_reports_after_burn_in": 382154
+  }
+}

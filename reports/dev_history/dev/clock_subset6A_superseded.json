@@ -1,0 +1,159 @@
+{
+  "gate_ns": 5000.0,
+  "gauge": "median offset over calibrated receivers = 0",
+  "min_obs": 200,
+  "model": "tau = T + b + d*hours_from_mid_hour",
+  "receivers": {
+    "10": {
+      "drift_ns_per_h": 23.40177047465381,
+      "n_obs": 9823,
+      "offset_ns": 421.9599134834836,
+      "residual_scale_ns": 76.25532965588731
+    },
+    "121": {
+      "drift_ns_per_h": 0.382428597682595,
+      "n_obs": 4457,
+      "offset_ns": 40.71627049589246,
+      "residual_scale_ns": 32.196878252989386
+    },
+    "124": {
+      "drift_ns_per_h": 42.62361440880437,
+      "n_obs": 7129,
+      "offset_ns": -65.41532962103082,
+      "residual_scale_ns": 58.39410014710713
+    },
+    "132": {
+      "drift_ns_per_h": 35.698853494931114,
+      "n_obs": 976,
+      "offset_ns": 35.33614582709912,
+      "residual_scale_ns": 28.543804433743816
+    },
+    "134": {
+      "drift_ns_per_h": -367.2115394119163,
+      "n_obs": 234,
+      "offset_ns": 737.1226271680545,
+      "residual_scale_ns": 38.883448747207915
+    },
+    "136": {
+      "drift_ns_per_h": 110.39504591173565,
+      "n_obs": 4815,
+      "offset_ns": -179.15197545791563,
+      "residual_scale_ns": 23.083503984642213
+    },
+    "14": {
+      "drift_ns_per_h": 70.61957153950719,
+      "n_obs": 14607,
+      "offset_ns": 389.18614790569404,
+      "residual_scale_ns": 39.64348889567819
+    },
+    "143": {
+      "drift_ns_per_h": 95.91227627171544,
+      "n_obs": 4425,
+      "offset_ns": 212.76899533151598,
+      "residual_scale_ns": 45.983858248566165
+    },
+    "147": {
+      "drift_ns_per_h": 41.23211809332119,
+      "n_obs": 19655,
+      "offset_ns": -55.88962501964023,
+      "residual_scale_ns": 25.584385122842672
+    },
+    "149": {
+      "drift_ns_per_h": 605.287870445599,
+      "n_obs": 573,
+      "offset_ns": 593.545423374768,
+      "residual_scale_ns": 20.55358731573897
+    },
+    "257": {
+      "drift_ns_per_h": 59.543580578842764,
+      "n_obs": 897,
+      "offset_ns": 716.8842570212186,
+      "residual_scale_ns": 28.683417303475963
+    },
+    "263": {
+      "drift_ns_per_h": -21.60817459408383,
+      "n_obs": 2505,
+      "offset_ns": 44.61799997528229,
+      "residual_scale_ns": 51.33049866509727
+    },
+    "299": {
+      "drift_ns_per_h": 3.414660340831583,
+      "n_obs": 809,
+      "offset_ns": -35.62350258990143,
+      "residual_scale_ns": 37.124456940412166
+    },
+    "402": {
+      "drift_ns_per_h": 69.5380737464906,
+      "n_obs": 5177,
+      "offset_ns": -302.6650660950689,
+      "residual_scale_ns": 40.85167064943829
+    },
+    "414": {
+      "drift_ns_per_h": 73.97958257922026,
+      "n_obs": 1352,
+      "offset_ns": -120510.42339245466,
+      "residual_scale_ns": 80.08410231534624
+    },
+    "460": {
+      "drift_ns_per_h": -82.63256870377417,
+      "n_obs": 3681,
+      "offset_ns": -120524.57195762459,
+      "residual_scale_ns": 35.926157413040606
+    },
+    "470": {
+      "drift_ns_per_h": 49.607717210902024,
+      "n_obs": 8859,
+      "offset_ns": -120730.33331589845,
+      "residual_scale_ns": 36.98858501589502
+    },
+    "474": {
+      "drift_ns_per_h": 70.22040845660402,
+      "n_obs": 18277,
+      "offset_ns": -120618.45215236985,
+      "residual_scale_ns": 30.560788502963714
+    },
+    "550": {
+      "drift_ns_per_h": -131.975456998663,
+      "n_obs": 465,
+      "offset_ns": -120436.35068918794,
+      "residual_scale_ns": 27.299620717594262
+    },
+    "564": {
+      "drift_ns_per_h": 33.82265712690486,
+      "n_obs": 19622,
+      "offset_ns": 91.08401067762226,
+      "residual_scale_ns": 7.516354073866775
+    },
+    "568": {
+      "drift_ns_per_h": 36.45650504744075,
+      "n_obs": 13437,
+      "offset_ns": -32.778926308793125,
+      "residual_scale_ns": 27.225185150351372
+    },
+    "569": {
+      "drift_ns_per_h": -38.311193570665864,
+      "n_obs": 20352,
+      "offset_ns": 0.0,
+      "residual_scale_ns": 31.86414889227727
+    },
+    "598": {
+      "drift_ns_per_h": 55.12511099631544,
+      "n_obs": 10024,
+      "offset_ns": 55.15230219730043,
+      "residual_scale_ns": 38.77509144447593
+    },
+    "632": {
+      "drift_ns_per_h": 55.315521310361795,
+      "n_obs": 14962,
+      "offset_ns": -12.837327650308332,
+      "residual_scale_ns": 26.241691373031422
+    },
+    "663": {
+      "drift_ns_per_h": 191.98759898528377,
+      "n_obs": 403,
+      "offset_ns": 483.0001305734175,
+      "residual_scale_ns": 29.357226835789422
+    }
+  },
+  "source": "LocaRDS subset 6, aircraft group A, trusted, >=3 good receivers"
+}

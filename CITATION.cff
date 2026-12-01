@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this package, please cite it as below."
+title: "Learned and Analytic Verification of ADS-B Position Claims in Crowdsourced IoT Sensor Networks at Fixed False-Alarm Rates: Reproducibility Package"
+version: 1.0.0
+date-released: 2026-12-01
+doi: 10.5281/zenodo.24710927
+repository-code: "https://github.com/cansinturguner/ADSB-TDoA-Verifier"
+authors:
+  - family-names: Turguner
+    given-names: Cansin
+    affiliation: "Istanbul University-Cerrahpasa"
+    orcid: "https://orcid.org/0000-0002-1946-5276"
+  - family-names: Aydin
+    given-names: Muhammed Ali
+    affiliation: "Istanbul University-Cerrahpasa"
+    orcid: "https://orcid.org/0000-0002-1846-6090"
+license:
+  - MIT
+  - CC-BY-SA-4.0
+keywords:
+  - ADS-B
+  - TDoA
+  - location verification
+  - crowdsourced sensing
+  - OpenSky
+  - LocaRDS
+  - conformal prediction

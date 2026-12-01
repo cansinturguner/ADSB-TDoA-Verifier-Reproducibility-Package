@@ -1,0 +1,41 @@
+11:23:10 train 1033171 early-stop 118357 subset6 120475
+11:23:41 base A0_300 {'B2b_pos_glrt': [0.559, 0.742, 0.632, 0.783, 0.928], 'learned': [0.637, 0.801, 0.717, 0.817, 0.941]}
+11:24:12 gaussian_noise A0_300 {'B2b_pos_glrt': [0.559, 0.742, 0.632, 0.783, 0.928], 'learned': [0.637, 0.801, 0.717, 0.817, 0.941]}
+11:24:26 ep 0 loss 0.2714 val AUPRC 0.9501 AUROC 0.9446 (14s)
+11:24:40 ep 1 loss 0.2502 val AUPRC 0.9513 AUROC 0.9458 (13s)
+11:24:53 ep 2 loss 0.2471 val AUPRC 0.9521 AUROC 0.9467 (13s)
+11:25:07 ep 3 loss 0.2438 val AUPRC 0.9532 AUROC 0.9480 (14s)
+11:25:19 ep 4 loss 0.2433 val AUPRC 0.9532 AUROC 0.9480 (12s)
+11:25:30 ep 5 loss 0.2403 val AUPRC 0.9534 AUROC 0.9482 (11s)
+11:25:43 ep 6 loss 0.2400 val AUPRC 0.9541 AUROC 0.9492 (13s)
+11:25:55 ep 7 loss 0.2386 val AUPRC 0.9543 AUROC 0.9493 (12s)
+11:26:16 no_hybrid A0_300 {'B2b_pos_glrt': [0.559, 0.742, 0.632, 0.783, 0.928], 'learned': [0.594, 0.816, 0.724, 0.794, 0.881]}
+11:26:46 ep 0 loss 0.2701 val AUPRC 0.9509 AUROC 0.9454 (31s)
+11:27:17 ep 1 loss 0.2480 val AUPRC 0.9526 AUROC 0.9471 (30s)
+11:27:46 ep 2 loss 0.2443 val AUPRC 0.9531 AUROC 0.9476 (30s)
+11:28:59 ep 3 loss 0.2406 val AUPRC 0.9542 AUROC 0.9489 (73s)
+11:29:29 ep 4 loss 0.2398 val AUPRC 0.9545 AUROC 0.9493 (30s)
+11:29:58 ep 5 loss 0.2364 val AUPRC 0.9545 AUROC 0.9493 (29s)
+11:30:29 ep 6 loss 0.2359 val AUPRC 0.9551 AUROC 0.9499 (31s)
+11:31:55 ep 7 loss 0.2346 val AUPRC 0.9553 AUROC 0.9501 (86s)
+11:32:25 rssi A0_300 {'B2b_pos_glrt': [0.559, 0.742, 0.632, 0.783, 0.928], 'learned': [0.588, 0.82, 0.706, 0.833, 0.949]}
+11:32:56 ep 0 loss 0.0635 val AUPRC 0.9971 AUROC 0.9972 (31s)
+11:33:26 ep 1 loss 0.0452 val AUPRC 0.9975 AUROC 0.9976 (30s)
+11:33:55 ep 2 loss 0.0428 val AUPRC 0.9976 AUROC 0.9977 (30s)
+11:34:27 ep 3 loss 0.0416 val AUPRC 0.9977 AUROC 0.9978 (31s)
+11:34:57 ep 4 loss 0.0409 val AUPRC 0.9978 AUROC 0.9979 (30s)
+11:35:26 ep 5 loss 0.0401 val AUPRC 0.9979 AUROC 0.9980 (30s)
+11:35:57 ep 6 loss 0.0389 val AUPRC 0.9979 AUROC 0.9980 (31s)
+11:36:29 ep 7 loss 0.0392 val AUPRC 0.9980 AUROC 0.9980 (32s)
+11:36:59 offsets_ge1km A0_300 {'B2b_pos_glrt': [0.559, 0.742, 0.632, 0.783, 0.928], 'learned': [0.482, 0.632, 0.501, 0.655, 0.93]}
+11:37:33 ep 0 loss 0.4182 val AUPRC 0.8930 AUROC 0.8870 (30s)
+11:38:03 ep 1 loss 0.3704 val AUPRC 0.9005 AUROC 0.8956 (30s)
+11:38:33 ep 2 loss 0.3579 val AUPRC 0.9061 AUROC 0.9008 (29s)
+11:39:02 ep 3 loss 0.3504 val AUPRC 0.9081 AUROC 0.9022 (29s)
+11:39:32 ep 4 loss 0.3440 val AUPRC 0.9141 AUROC 0.9083 (30s)
+11:40:01 ep 5 loss 0.3385 val AUPRC 0.9165 AUROC 0.9105 (29s)
+11:40:31 ep 6 loss 0.3334 val AUPRC 0.9168 AUROC 0.9112 (29s)
+11:41:01 ep 7 loss 0.3305 val AUPRC 0.9169 AUROC 0.9111 (30s)
+11:41:30 no_calibration A0_300 {'B2b_pos_glrt': [0.031, 0.021, 0.007, 0.01, 0.01], 'learned': [0.489, 0.765, 0.564, 0.737, 0.879]}
+11:42:04 all_receivers A0_300 {'B2b_pos_glrt': [0.01, 0.01, 0.01, 0.01, 0.01], 'learned': [0.01, 0.012, 0.01, 0.01, 0.009]}
+11:42:04 ABLATIONS DONE

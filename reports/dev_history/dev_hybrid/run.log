@@ -1,0 +1,22 @@
+21:13:33 train 1151528 subset6A 60997 subset6B 59478
+21:13:33 train set_transformer seed 0
+21:14:42 ep 0 loss 0.2585 val AUPRC 0.9511 AUROC 0.9477 (68s)
+21:15:40 ep 1 loss 0.2426 val AUPRC 0.9530 AUROC 0.9497 (58s)
+21:16:45 ep 2 loss 0.2377 val AUPRC 0.9521 AUROC 0.9489 (65s)
+21:18:09 ep 3 loss 0.2321 val AUPRC 0.9540 AUROC 0.9510 (84s)
+21:22:04 ep 4 loss 0.2275 val AUPRC 0.9533 AUROC 0.9501 (235s)
+21:22:57 ep 5 loss 0.2228 val AUPRC 0.9543 AUROC 0.9514 (53s)
+21:23:50 ep 6 loss 0.2182 val AUPRC 0.9536 AUROC 0.9507 (52s)
+21:24:43 ep 7 loss 0.2149 val AUPRC 0.9538 AUROC 0.9509 (53s)
+21:24:43 train deepsets seed 0
+21:25:14 ep 0 loss 0.2682 val AUPRC 0.9468 AUROC 0.9436 (32s)
+21:25:46 ep 1 loss 0.2500 val AUPRC 0.9493 AUROC 0.9460 (32s)
+21:26:18 ep 2 loss 0.2464 val AUPRC 0.9494 AUROC 0.9458 (32s)
+21:26:52 ep 3 loss 0.2431 val AUPRC 0.9506 AUROC 0.9475 (34s)
+21:27:25 ep 4 loss 0.2415 val AUPRC 0.9521 AUROC 0.9483 (33s)
+21:27:58 ep 5 loss 0.2394 val AUPRC 0.9523 AUROC 0.9491 (33s)
+21:28:31 ep 6 loss 0.2377 val AUPRC 0.9525 AUROC 0.9494 (33s)
+21:29:03 ep 7 loss 0.2362 val AUPRC 0.9524 AUROC 0.9493 (32s)
+21:29:16 B6 trained
+21:29:46 G1 set_transformer_seed0 passing cells (3-6 rx, <=1 km): 2 of 9
+21:29:46 G1 deepsets_seed0 passing cells (3-6 rx, <=1 km): 7 of 9

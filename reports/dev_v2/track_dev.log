@@ -1,0 +1,30 @@
+22:09:18 early-stop 118357 subset6 120475
+22:09:18 early-stop segments 957
+22:09:20 B5 grid 5 0.0 0.8 good 32 mean TPR 0.008 coverage 0.837
+22:09:20 B5 grid 5 0.0 0.9 good 34 mean TPR 0.008 coverage 0.846
+22:09:20 B5 grid 5 0.0 0.95 good 38 mean TPR 0.008 coverage 0.908
+22:09:21 B5 grid 5 20.0 0.8 good 32 mean TPR 0.007 coverage 0.837
+22:09:21 B5 grid 5 20.0 0.9 good 34 mean TPR 0.007 coverage 0.846
+22:09:22 B5 grid 5 20.0 0.95 good 38 mean TPR 0.008 coverage 0.908
+22:09:22 B5 grid 5 50.0 0.8 good 32 mean TPR 0.007 coverage 0.833
+22:09:23 B5 grid 5 50.0 0.9 good 34 mean TPR 0.007 coverage 0.842
+22:09:23 B5 grid 5 50.0 0.95 good 38 mean TPR 0.008 coverage 0.906
+22:09:24 B5 grid 10 0.0 0.8 good 33 mean TPR 0.007 coverage 0.803
+22:09:24 B5 grid 10 0.0 0.9 good 37 mean TPR 0.008 coverage 0.887
+22:09:24 B5 grid 10 0.0 0.95 good 37 mean TPR 0.008 coverage 0.887
+22:09:25 B5 grid 10 20.0 0.8 good 33 mean TPR 0.007 coverage 0.803
+22:09:25 B5 grid 10 20.0 0.9 good 37 mean TPR 0.008 coverage 0.887
+22:09:26 B5 grid 10 20.0 0.95 good 37 mean TPR 0.008 coverage 0.887
+22:09:26 B5 grid 10 50.0 0.8 good 33 mean TPR 0.007 coverage 0.798
+22:09:27 B5 grid 10 50.0 0.9 good 36 mean TPR 0.008 coverage 0.885
+22:09:27 B5 grid 10 50.0 0.95 good 37 mean TPR 0.008 coverage 0.885
+22:09:27 B5 chosen {'m_pair': 5, 'd_pair_km': 0.0, 't_sensor_quantile': 0.95, 't_sensor': 2988.7921596388865, 'good_sensors': 38, 'tpr': {'A1T': 0.01044932079414838, 'A0_300': 0.0073145245559038665, 'A0_1000': 0.0073145245559038665}, 'mean_tpr': 0.008359456635318705, 'coverage': 0.9080459770114943}
+22:09:27 subset6 segments 829
+  return np.nanmedian(y, axis=1)
+  T = (w * b.tau).sum(1) / w.sum(1)
+  med = np.nanmedian(np.where(b.mask, b.tau, np.nan), axis=1)
+22:09:41 A1T {'B_RF_mad': 0.41, 'B1_ref': 0.619, 'B2_chi2': 0.615, 'B2b_pos_glrt': 0.6, 'B4_huber': 0.615, 'deepsets': 0.721, 'B5_baege': 0.008}
+22:09:49 A0_100 {'B_RF_mad': 0.081, 'B1_ref': 0.101, 'B2_chi2': 0.248, 'B2b_pos_glrt': 0.282, 'B4_huber': 0.253, 'deepsets': 0.258, 'B5_baege': 0.007}
+22:09:56 A0_300 {'B_RF_mad': 0.327, 'B1_ref': 0.408, 'B2_chi2': 0.583, 'B2b_pos_glrt': 0.618, 'B4_huber': 0.592, 'deepsets': 0.678, 'B5_baege': 0.007}
+22:10:04 A0_1000 {'B_RF_mad': 0.572, 'B1_ref': 0.686, 'B2_chi2': 0.8, 'B2b_pos_glrt': 0.818, 'B4_huber': 0.801, 'deepsets': 0.848, 'B5_baege': 0.007}
+22:10:10 A0_3000 {'B_RF_mad': 0.702, 'B1_ref': 0.806, 'B2_chi2': 0.866, 'B2b_pos_glrt': 0.873, 'B4_huber': 0.867, 'deepsets': 0.893, 'B5_baege': 0.007}

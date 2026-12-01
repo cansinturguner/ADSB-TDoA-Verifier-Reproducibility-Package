@@ -1,0 +1,6 @@
+{
+  "receivers": 36,
+  "spread_median_ns": 104.45490264892578,
+  "spread_q90_ns": 392.61566162109375,
+  "spread_max_ns": 447.6090393066406
+}

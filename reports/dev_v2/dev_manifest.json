@@ -1,0 +1,21 @@
+{
+  "hybrid": true,
+  "layout": "v2",
+  "partitions": [
+    {
+      "name": "train",
+      "reports": 1033171,
+      "row_id_sha256": "d085c5d9e56d07d8aa16fd2e83212c02a481e2cdedd3a0e59c143fd013075109"
+    },
+    {
+      "name": "early_stop",
+      "reports": 118357,
+      "row_id_sha256": "623a4d0640efac3847cecb0a7719e70d604357b53285680844cad5445ef05894"
+    },
+    {
+      "name": "conformal",
+      "reports": 120475,
+      "row_id_sha256": "a953801fde8e0790c3cd4df9c13b6757a481f3ec9d7b4079ba25ae365a12660d"
+    }
+  ]
+}

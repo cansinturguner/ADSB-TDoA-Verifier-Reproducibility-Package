@@ -1,0 +1,22 @@
+{
+  "subset": 7,
+  "source_zip": "subset_7.zip",
+  "source_zip_sha256": "c4805da595f7a31fc6186b8bf6d7e6847d7c7cdaeb2764c82c47035a52348c45",
+  "members": [
+    "subset_7/set_7_sensors.csv",
+    "subset_7/set_7_aircraft.csv",
+    "subset_7/set_7.csv"
+  ],
+  "sensors_total": 716,
+  "sensors_good": 39,
+  "aircraft_trusted": 107,
+  "counts": {
+    "rows": 6345589,
+    "receptions": 27514781
+  },
+  "outputs": {
+    "sensors.parquet": "b4187a90c3b4e96e239772553e7a2505f9e5371adc8ab06689e03e262afdd6e8",
+    "messages.parquet": "cfbcef3a97ea90666a81c67d8241d6fa96270347068ab93f4dac311aabd54600",
+    "receptions.parquet": "7a85226beba6f4727d92c23db1a731c1914e09cce9496ce4efff6ccaa1a4eee6"
+  }
+}
