@@ -1,6 +1,7 @@
 cff-version: 1.2.0
-message: "If you use this package, please cite it as below."
-title: "Learned and Analytic Verification of ADS-B Position Claims in Crowdsourced IoT Sensor Networks at Fixed False-Alarm Rates: Reproducibility Package"
+message: "If you use this software, please cite the associated manuscript, this software package, and the LocaRDS dataset."
+title: "ADS-B TDoA Verifier Reproducibility Package"
+type: software
 version: 1.0.0
 date-released: 2026-12-01
 doi: 10.5281/zenodo.24710927
@@ -25,3 +26,42 @@ keywords:
   - OpenSky
   - LocaRDS
   - conformal prediction
+references:
+  - type: article
+    title: "Learned and Analytic Verification of ADS-B Position Claims in Crowdsourced IoT Sensor Networks at Fixed False-Alarm Rates"
+    authors:
+      - family-names: Turguner
+        given-names: Cansin
+      - family-names: Aydin
+        given-names: Muhammed Ali
+    year: 2026
+  - type: article
+    title: "LocaRDS: A Localization Reference Data Set"
+    authors:
+      - family-names: "Schäfer"
+        given-names: Matthias
+      - family-names: Strohmeier
+        given-names: Martin
+      - family-names: Leonardi
+        given-names: Mauro
+      - family-names: Lenders
+        given-names: Vincent
+    journal: "Sensors"
+    volume: 21
+    issue: 16
+    start: 5516
+    doi: "10.3390/s21165516"
+    year: 2021
+  - type: dataset
+    title: "LocaRDS: A Localization Reference Data Set"
+    authors:
+      - family-names: "Schäfer"
+        given-names: Matthias
+      - family-names: Strohmeier
+        given-names: Martin
+      - family-names: Leonardi
+        given-names: Mauro
+      - family-names: Lenders
+        given-names: Vincent
+    doi: "10.5281/zenodo.4739276"
+    year: 2021

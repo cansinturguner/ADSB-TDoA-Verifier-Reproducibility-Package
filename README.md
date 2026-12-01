@@ -1,4 +1,4 @@
-# Learned and analytic verification of ADS-B position claims — reproducibility package
+# ADS-B TDoA Verifier Reproducibility Package
 
 This package reproduces every number and figure of the study "Learned and
 Analytic Verification of ADS-B Position Claims in Crowdsourced IoT Sensor
